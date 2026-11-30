@@ -1,6 +1,7 @@
 Application Monitoring Configuration
 
 Monitoring: Enabled
+Monitoring Service: Azure Monitor
 CPU Monitoring: Enabled
 Memory Monitoring: Enabled
 Alert Notifications: Enabled
