@@ -1,0 +1,5 @@
+Application Review Configuration
+
+Monitoring: Enabled
+Logging: Enabled
+Environment: Development
