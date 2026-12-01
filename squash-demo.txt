@@ -1,0 +1,5 @@
+Squash and Merge Practice
+
+First commit: Initial feature setup.
+
+Second commit: Added deployment configuration.
