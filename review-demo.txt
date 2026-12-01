@@ -1,5 +1,6 @@
 Application Review Configuration
 
 Monitoring: Enabled
+Monitoring Service: Azure Monitor
 Logging: Enabled
 Environment: Development
