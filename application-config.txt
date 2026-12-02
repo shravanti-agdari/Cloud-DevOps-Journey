@@ -1,0 +1,6 @@
+Application Configuration
+
+Application: Cloud Operations
+Environment: Development
+Logging: Enabled
+Monitoring: Enabled
