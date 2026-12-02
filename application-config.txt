@@ -1,6 +1,6 @@
 Application Configuration
 
 Application: Cloud Operations
-Environment: Development
+Environment: Production
 Logging: Enabled
 Monitoring: Enabled
