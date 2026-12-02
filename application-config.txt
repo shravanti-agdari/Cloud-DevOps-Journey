@@ -1,6 +1,10 @@
 Application Configuration
 
 Application: Cloud Operations
+<<<<<<< HEAD
 Environment: Testing
+=======
+Environment: Production
+>>>>>>> feature/developer-b
 Logging: Enabled
 Monitoring: Enabled
