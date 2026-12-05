@@ -1,7 +1,5 @@
 # Day 03 – Windows Server Local User, Security Group and NTFS Permission Management
 
-<text></text>
-
 **Status:** Completed  
 **Environment:** Azure-hosted Windows Server VM  
 **Administration tools:** Computer Management and Windows PowerShell
