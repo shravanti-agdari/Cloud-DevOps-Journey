@@ -8,11 +8,11 @@ The roadmap progresses through Git and GitHub, Linux and Bash, PowerShell, netwo
 
 See [Learning Progress: Days 1–10](docs/learning-progress/day-01-10.md) for the recorded completion status and verified practical outcomes.
 
-## Weekly roadmap documentation
+## Roadmap documentation
 
-The 114-day roadmap is organized into 17 weekly folders. Each week has a summary page with daily checklists, an evidence register, validation notes and a weekly outcome section. Daily records will be added as the work is completed.
+The repository is organized into 19 folders named after the actual learning stages in the 114-day roadmap, with the corresponding day ranges shown in each folder. Each stage includes a daily checklist, evidence register, validation and troubleshooting notes, and an outcome summary. Daily records will be added as the work is completed.
 
-[Browse weekly reports](docs/weekly-reports/)
+[Browse the roadmap folders](docs/roadmap/)
 
 ## Five portfolio projects
 
