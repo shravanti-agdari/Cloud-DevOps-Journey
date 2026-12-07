@@ -14,13 +14,13 @@ Network diagnostics exercises
 
 ## Daily learning records
 
-- [ ] [Day 015](day-015.md) – To be documented after completion
-- [ ] [Day 016](day-016.md) – To be documented after completion
-- [ ] [Day 017](day-017.md) – To be documented after completion
-- [ ] [Day 018](day-018.md) – To be documented after completion
-- [ ] [Day 019](day-019.md) – To be documented after completion
-- [ ] [Day 020](day-020.md) – To be documented after completion
-- [ ] [Day 021](day-021.md) – To be documented after completion
+- [ ] Day 015 – To be documented after completion
+- [ ] Day 016 – To be documented after completion
+- [ ] Day 017 – To be documented after completion
+- [ ] Day 018 – To be documented after completion
+- [ ] Day 019 – To be documented after completion
+- [ ] Day 020 – To be documented after completion
+- [ ] Day 021 – To be documented after completion
 
 ## Implementation summary
 
