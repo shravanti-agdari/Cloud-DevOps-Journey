@@ -14,10 +14,10 @@ Linux administration and system-info.sh
 
 ## Daily learning records
 
-- [ ] [Day 008](day-008.md) – To be documented after completion
-- [ ] [Day 009](day-009.md) – To be documented after completion
-- [ ] [Day 010](day-010.md) – To be documented after completion
-- [ ] [Day 011](day-011.md) – To be documented after completion
+- [ ] Day 008 – To be documented after completion
+- [ ] Day 009 – To be documented after completion
+- [ ] Day 010 – To be documented after completion
+- [ ] Day 011 – To be documented after completion
 
 ## Implementation summary
 
