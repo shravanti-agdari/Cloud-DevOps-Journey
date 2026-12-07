@@ -14,12 +14,12 @@ Complete Project 2 – CI/CD Automation
 
 ## Daily learning records
 
-- [ ] [Day 050](day-050.md) – To be documented after completion
-- [ ] [Day 051](day-051.md) – To be documented after completion
-- [ ] [Day 052](day-052.md) – To be documented after completion
-- [ ] [Day 053](day-053.md) – To be documented after completion
-- [ ] [Day 054](day-054.md) – To be documented after completion
-- [ ] [Day 055](day-055.md) – To be documented after completion
+- [ ] Day 050 – To be documented after completion
+- [ ] Day 051 – To be documented after completion
+- [ ] Day 052 – To be documented after completion
+- [ ] Day 053 – To be documented after completion
+- [ ] Day 054 – To be documented after completion
+- [ ] Day 055 – To be documented after completion
 
 ## Implementation summary
 
