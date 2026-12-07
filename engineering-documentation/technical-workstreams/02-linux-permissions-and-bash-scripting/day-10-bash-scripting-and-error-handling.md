@@ -139,7 +139,7 @@ The following evidence was captured in the 2026-12-07 lab session and reviewed d
 3. **Error handling:** terminal screenshot showing `error-demo.sh`, the missing-directory error, and exit status `2`.
 4. **Final validation:** terminal screenshot showing both `bash -n` checks returning `0` and `ls -l system-info.sh` showing `-rwxr-xr-x`.
 
-**Evidence file note:** The screenshots were shared in the ChatGPT lab session. They have not been added as binary image files to this repository in this change. If retaining the original PNGs in GitHub is desired, copy sanitized screenshots into this folder and link them here.
+**Evidence PDF:** [Day 10 Bash scripting lab evidence](evidence/day-10-bash-scripting-lab-evidence.pdf). The PDF includes the terminal screenshots reviewed during the lab session, along with the observed validation results.
 
 ## Technical notes
 
