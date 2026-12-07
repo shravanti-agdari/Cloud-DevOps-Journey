@@ -46,5 +46,3 @@ Day 10 observed checks:
 - `bash -n error-demo.sh` – exit status `0`
 - `ls -l system-info.sh` – `-rwxr-xr-x`
 
-## Outcome
-Day 8 practical and assessment results are recorded. Day 9 core permissions work is recorded, but process-management coverage requires verification. Day 10 practical work and technical validation are recorded, but the knowledge assessment remains pending. Keep this workstream in progress until the outstanding activities have been completed and reviewed.
