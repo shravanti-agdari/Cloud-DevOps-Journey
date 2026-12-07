@@ -14,13 +14,13 @@ Git workflow practice
 
 ## Daily learning records
 
-- [ ] [Day 001](day-001.md) – To be documented after completion
-- [ ] [Day 002](day-002.md) – To be documented after completion
-- [ ] [Day 003](day-003.md) – To be documented after completion
-- [ ] [Day 004](day-004.md) – To be documented after completion
-- [ ] [Day 005](day-005.md) – To be documented after completion
-- [ ] [Day 006](day-006.md) – To be documented after completion
-- [ ] [Day 007](day-007.md) – To be documented after completion
+- [ ] Day 001 – To be documented after completion
+- [ ] Day 002 – To be documented after completion
+- [ ] Day 003 – To be documented after completion
+- [ ] Day 004 – To be documented after completion
+- [ ] Day 005 – To be documented after completion
+- [ ] Day 006 – To be documented after completion
+- [ ] Day 007 – To be documented after completion
 
 ## Implementation summary
 
