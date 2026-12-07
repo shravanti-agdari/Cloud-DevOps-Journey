@@ -14,13 +14,13 @@ Project 4 – DevSecOps Pipeline begins
 
 ## Daily learning records
 
-- [ ] [Day 083](day-083.md) – To be documented after completion
-- [ ] [Day 084](day-084.md) – To be documented after completion
-- [ ] [Day 085](day-085.md) – To be documented after completion
-- [ ] [Day 086](day-086.md) – To be documented after completion
-- [ ] [Day 087](day-087.md) – To be documented after completion
-- [ ] [Day 088](day-088.md) – To be documented after completion
-- [ ] [Day 089](day-089.md) – To be documented after completion
+- [ ] Day 083 – To be documented after completion
+- [ ] Day 084 – To be documented after completion
+- [ ] Day 085 – To be documented after completion
+- [ ] Day 086 – To be documented after completion
+- [ ] Day 087 – To be documented after completion
+- [ ] Day 088 – To be documented after completion
+- [ ] Day 089 – To be documented after completion
 
 ## Implementation summary
 
