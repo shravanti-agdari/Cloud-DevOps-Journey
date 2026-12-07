@@ -14,12 +14,12 @@ Complete Project 1 – Azure Enterprise Landing Zone
 
 ## Daily learning records
 
-- [ ] [Day 064](day-064.md) – To be documented after completion
-- [ ] [Day 065](day-065.md) – To be documented after completion
-- [ ] [Day 066](day-066.md) – To be documented after completion
-- [ ] [Day 067](day-067.md) – To be documented after completion
-- [ ] [Day 068](day-068.md) – To be documented after completion
-- [ ] [Day 069](day-069.md) – To be documented after completion
+- [ ] Day 064 – To be documented after completion
+- [ ] Day 065 – To be documented after completion
+- [ ] Day 066 – To be documented after completion
+- [ ] Day 067 – To be documented after completion
+- [ ] Day 068 – To be documented after completion
+- [ ] Day 069 – To be documented after completion
 
 ## Implementation summary
 
