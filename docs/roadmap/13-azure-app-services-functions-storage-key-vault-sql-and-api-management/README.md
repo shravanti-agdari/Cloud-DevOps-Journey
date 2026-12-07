@@ -14,12 +14,12 @@ Complete Project 3 – Cloud-Native Application
 
 ## Daily learning records
 
-- [ ] [Day 077](day-077.md) – To be documented after completion
-- [ ] [Day 078](day-078.md) – To be documented after completion
-- [ ] [Day 079](day-079.md) – To be documented after completion
-- [ ] [Day 080](day-080.md) – To be documented after completion
-- [ ] [Day 081](day-081.md) – To be documented after completion
-- [ ] [Day 082](day-082.md) – To be documented after completion
+- [ ] Day 077 – To be documented after completion
+- [ ] Day 078 – To be documented after completion
+- [ ] Day 079 – To be documented after completion
+- [ ] Day 080 – To be documented after completion
+- [ ] Day 081 – To be documented after completion
+- [ ] Day 082 – To be documented after completion
 
 ## Implementation summary
 
