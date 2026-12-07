@@ -14,13 +14,13 @@ Azure foundation exercises
 
 ## Daily learning records
 
-- [ ] [Day 022](day-022.md) – To be documented after completion
-- [ ] [Day 023](day-023.md) – To be documented after completion
-- [ ] [Day 024](day-024.md) – To be documented after completion
-- [ ] [Day 025](day-025.md) – To be documented after completion
-- [ ] [Day 026](day-026.md) – To be documented after completion
-- [ ] [Day 027](day-027.md) – To be documented after completion
-- [ ] [Day 028](day-028.md) – To be documented after completion
+- [ ] Day 022 – To be documented after completion
+- [ ] Day 023 – To be documented after completion
+- [ ] Day 024 – To be documented after completion
+- [ ] Day 025 – To be documented after completion
+- [ ] Day 026 – To be documented after completion
+- [ ] Day 027 – To be documented after completion
+- [ ] Day 028 – To be documented after completion
 
 ## Implementation summary
 
