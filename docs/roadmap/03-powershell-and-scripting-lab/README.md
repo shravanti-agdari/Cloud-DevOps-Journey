@@ -14,9 +14,9 @@ PowerShell automation
 
 ## Daily learning records
 
-- [ ] [Day 012](day-012.md) – To be documented after completion
-- [ ] [Day 013](day-013.md) – To be documented after completion
-- [ ] [Day 014](day-014.md) – To be documented after completion
+- [ ] Day 012 – To be documented after completion
+- [ ] Day 013 – To be documented after completion
+- [ ] Day 014 – To be documented after completion
 
 ## Implementation summary
 
