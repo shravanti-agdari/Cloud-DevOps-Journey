@@ -14,11 +14,11 @@ Complete Project 4 – DevSecOps Pipeline
 
 ## Daily learning records
 
-- [ ] [Day 090](day-090.md) – To be documented after completion
-- [ ] [Day 091](day-091.md) – To be documented after completion
-- [ ] [Day 092](day-092.md) – To be documented after completion
-- [ ] [Day 093](day-093.md) – To be documented after completion
-- [ ] [Day 094](day-094.md) – To be documented after completion
+- [ ] Day 090 – To be documented after completion
+- [ ] Day 091 – To be documented after completion
+- [ ] Day 092 – To be documented after completion
+- [ ] Day 093 – To be documented after completion
+- [ ] Day 094 – To be documented after completion
 
 ## Implementation summary
 
