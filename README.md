@@ -6,13 +6,13 @@ A hands-on engineering portfolio following a structured 114-day Cloud & DevOps r
 
 The roadmap progresses through Git and GitHub, Linux and Bash, PowerShell, networking, Azure and Azure DevOps, CI/CD, containers, infrastructure as code, Kubernetes, DevSecOps, monitoring, reliability, and a final capstone.
 
-See [Learning Progress: Days 1–10](docs/learning-progress/day-01-10.md) for the recorded completion status and verified practical outcomes.
+See [Learning Progress: Days 1–10](engineering-documentation/learning-progress/day-01-10.md) for the recorded completion status and verified practical outcomes.
 
 ## Roadmap documentation
 
 The repository is organized into 19 folders named after the actual learning stages in the 114-day roadmap, with the corresponding day ranges shown in each folder. Each stage includes a daily checklist, evidence register, validation and troubleshooting notes, and an outcome summary. Daily records will be added as the work is completed.
 
-[Browse the roadmap folders](docs/roadmap/)
+[Browse the roadmap folders](engineering-documentation/roadmap/)
 
 ## Five portfolio projects
 
