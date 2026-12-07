@@ -14,13 +14,13 @@ Project 2 – CI/CD Automation begins
 
 ## Daily learning records
 
-- [ ] [Day 029](day-029.md) – To be documented after completion
-- [ ] [Day 030](day-030.md) – To be documented after completion
-- [ ] [Day 031](day-031.md) – To be documented after completion
-- [ ] [Day 032](day-032.md) – To be documented after completion
-- [ ] [Day 033](day-033.md) – To be documented after completion
-- [ ] [Day 034](day-034.md) – To be documented after completion
-- [ ] [Day 035](day-035.md) – To be documented after completion
+- [ ] Day 029 – To be documented after completion
+- [ ] Day 030 – To be documented after completion
+- [ ] Day 031 – To be documented after completion
+- [ ] Day 032 – To be documented after completion
+- [ ] Day 033 – To be documented after completion
+- [ ] Day 034 – To be documented after completion
+- [ ] Day 035 – To be documented after completion
 
 ## Implementation summary
 
