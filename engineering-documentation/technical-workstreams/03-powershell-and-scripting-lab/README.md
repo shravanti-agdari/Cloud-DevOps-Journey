@@ -9,7 +9,7 @@ PowerShell fundamentals, scripting constructs, reusable functions and automation
 
 ## Daily learning records
 - [x] Day 012 – PowerShell fundamentals and file/system-report automation
-- [ ] Day 013 – To be documented after completion
+- [x] Day 013 – PowerShell conditions, loops and functions
 - [ ] Day 014 – To be documented after completion
 
 ## Day 12 – PowerShell fundamentals and file operations
@@ -26,28 +26,46 @@ PowerShell fundamentals, scripting constructs, reusable functions and automation
 - Date/time retrieval with Get-Date
 - Report generation with Out-File and -Append
 
-### Lab implementation
-The hands-on lab used a local Day12-Lab workspace and created server.txt, network.txt, server-backup.txt and system-report.txt.
-The server.txt file was populated with 'Azure Windows Server Lab'. The observed file length was 26 bytes. A system report was generated using $env:COMPUTERNAME and Get-Date, then read back using Get-Content.
-
-### Validation performed
-- Confirmed the lab directory and created files using Get-ChildItem.
-- Confirmed the copied backup file appeared in the directory listing.
-- Read back the written file content using Get-Content.
-- Inspected file name and length using Get-Item server.txt | Select-Object Name, Length.
-- Generated and displayed system-report.txt; captured output showed the computer name and report timestamp.
+### Lab implementation and validation
+The Day12-Lab workspace contained server.txt, network.txt, server-backup.txt and system-report.txt. The server.txt file was populated with 'Azure Windows Server Lab' and its observed length was 26 bytes. A system report was generated using $env:COMPUTERNAME and Get-Date, then read back using Get-Content.
 
 ### Evidence
-The submitted three-page PDF contains screenshots of (1) file and folder operations, (2) file content and pipeline inspection, and (3) system report automation.
+Day12-PowerShell-Practical-Evidence.pdf is uploaded and verified in the evidence/ directory.
 
-Evidence file: Day12-PowerShell-Practical-Evidence.pdf
-Repository status: The PDF has been reviewed, but the connected GitHub actions do not provide a binary-file upload operation. Add the PDF manually under evidence/Day12-PowerShell-Practical-Evidence.pdf to complete the evidence upload.
+## Day 13 – PowerShell conditions, loops and functions
 
-## Day 13–14
+### Scope completed
+- Conditional logic using if/else
+- Comparison operators including -eq, -ne, -gt, -lt, -ge and -le
+- Iteration through a collection using foreach
+- Function definition and invocation
+- Function parameters, including a string array and a folder path
+- File existence validation using Test-Path
+- Path construction using Join-Path
+- Troubleshooting PowerShell execution policy for the current session
+
+### Lab implementation
+Created a deployment prerequisite checker in Day13-Lab. The script defines Test-DeploymentPrerequisites with RequiredFiles and FolderPath parameters. It loops through each required filename, constructs the full path with Join-Path, checks it with Test-Path, and reports success or warning using if/else.
+
+The required-file list contained config.json and app.zip. config.json was created with development environment content. app.zip was initially absent so the script could demonstrate the missing-file warning; an empty app.zip placeholder was then created to validate the successful path.
+
+### Troubleshooting and validation
+- Initial script execution was blocked by the local PowerShell execution policy.
+- Inspected policy scopes using Get-ExecutionPolicy -List; the displayed scopes were Undefined.
+- Applied Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass for the current PowerShell session only.
+- Identified that the first saved deployment-check.ps1 file was empty; rewrote it and verified its contents using Get-Content.
+- First successful run reported config.json as available and app.zip as missing.
+- After creating app.zip, reran the script and confirmed both files were reported as available.
+- Completed the Day 13 knowledge check with 5/5.
+
+### Evidence
+Day13-PowerShell-Conditions-Loops-Functions-Evidence.pdf contains four screenshots covering the initial execution-policy issue, policy inspection and session workaround, prerequisite checker detecting the missing file, and successful validation after app.zip was created.
+
+Evidence file: Day13-PowerShell-Conditions-Loops-Functions-Evidence.pdf
+Upload destination: evidence/Day13-PowerShell-Conditions-Loops-Functions-Evidence.pdf
+
+## Day 14
 Pending.
 
-## Validation and troubleshooting
-Record checks actually performed, expected and observed results, errors encountered and their resolutions as each remaining day is completed.
-
 ## Outcome
-Day 12 practical exercises completed and validated from the submitted terminal screenshots. The workstream remains in progress until Days 13–14 are completed.
+Days 12 and 13 practical exercises are completed. Day 12 evidence is uploaded. Day 13 evidence is documented here and is awaiting PDF upload. The workstream remains in progress until Day 14 is completed.
